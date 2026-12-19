@@ -24,11 +24,15 @@ Serves at [http://localhost:8080](http://localhost:8080).
 
 ## Deployment
 
-Pushes to `main` trigger the GitHub Actions pipeline:
+Publishing a release triggers the GitHub Actions pipeline:
 
 1. Builds Hugo site inside a Docker multi-stage build.
-2. Pushes `durczokj/portfolio:latest` to DockerHub.
-3. SSHs into the VM, pulls the new image, restarts the container on port 80.
+2. Pushes `durczokj/portfolio:<release-tag>` to DockerHub.
+3. Deploys the image to the `prod` Kubernetes namespace, or to `dev` for a prerelease.
+
+The workflow can also be run manually with an image tag; it builds the selected
+workflow ref and deploys to `dev`. The dev deployment is not exposed by the
+current VM ingress configuration.
 
 ### Required GitHub Secrets
 
