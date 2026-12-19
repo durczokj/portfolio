@@ -75,8 +75,8 @@ params:
     enable: true
     intro: "Hello, my name is"
     title: "Jakub Durczok."
-    subtitle: "Lead Software Engineer — Data & AI"
-    content: "Lead Software Engineer building and leading teams that deliver scalable data, ML, and AI products used across 30+ global markets by a Fortune 50 FMCG leader."
+    subtitle: "Software Engineer – Data"
+    content: "Software Engineer at Google specializing in data processing platforms."
     image: /images/hero.jpeg
     bottomImage:
       enable: false
@@ -103,9 +103,9 @@ params:
     enable: true
     title: "About Me"
     content: |-
-      Lead Software Engineer building and leading teams that deliver scalable data, ML, and AI products used across 30+ global markets by a Fortune 50 FMCG leader. Core backend expertise in Python, Spark, SQL, and Azure with deep knowledge of Django, PostgreSQL, REST APIs, and distributed systems.
+      Software Engineer at Google focusing on data & AI, with a foundation in Python, Spark, and distributed data systems.
 
-      I hold a Master's degree (*summa cum laude*, ranked first in class) in Advanced Analytics — Big Data from SGH Warsaw School of Economics.
+      I build scalable cloud infrastructure and development environments that power data science and ML engineering at global scale.
     skills:
       enable: true
       title: "Technologies I work with:"
@@ -132,12 +132,19 @@ params:
   experience:
     enable: true
     items:
+      - company: "Google"
+        companyUrl: "https://www.google.com"
+        logo: "/images/logos/google.png"
+        jobs:
+          - name: "Lead Software Engineer — Data"
+            date: "October 2026 — Present"
+            content: 
       - company: "Procter & Gamble"
         companyUrl: "https://www.pg.com"
         logo: "/images/logos/pg.png"
         jobs:
           - name: "Lead Software Engineer — Data & AI"
-            date: "October 2025 — Present"
+            date: "October 2025 — September 2026"
             content: |
               - **Built an engineering platform covering 130 customers and terabytes of data** by designing a SOLID-based connector architecture on Databricks and Kedro with strategy pattern for SAP, Oracle, and PostgreSQL.
               - **Unified schema management across 5 backends** (Unity Catalog / Local / Memory / Oracle / PostgreSQL) by developing a database schema abstraction layer in Python with time-travel queries and SCD 2 logic.
