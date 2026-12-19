@@ -2,11 +2,11 @@ name: Build and Deploy
 
 on:
   release:
-    types: [published]
+    types: [released]
   workflow_dispatch:
     inputs:
       tag:
-        description: "Image tag to build and deploy (e.g. v0.1.0)"
+        description: "Image tag to build and deploy to production (e.g. v0.1.0)"
         required: true
         type: string
 
@@ -56,7 +56,7 @@ jobs:
         with:
           app_name: portfolio
           deployment_name: portfolio
-          namespace: ${{ github.event_name == 'release' && !github.event.release.prerelease && 'prod' || 'dev' }}
+          namespace: prod
           image_tag: ${{ steps.vars.outputs.tag }}
           server_host:    ${{ secrets.SERVER_HOST }}
           server_user:    ${{ secrets.SERVER_USER }}
